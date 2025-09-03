@@ -1,0 +1,402 @@
+# 北京市餐厅 (20个)
+- restaurant_id: restaurant_beijing_001
+  name: 全聚德烤鸭店
+  cuisine: 北京菜
+  location: Beijing
+  price_range: 150-300
+  rating: 4.7
+  created_at: '2025-08-29T10:00:00.000000'
+
+- restaurant_id: restaurant_beijing_002
+  name: 东来顺
+  cuisine: 火锅
+  location: Beijing
+  price_range: 120-200
+  rating: 4.6
+  created_at: '2025-08-29T10:05:00.000000'
+
+- restaurant_id: restaurant_beijing_003
+  name: 护国寺小吃
+  cuisine: 小吃
+  location: Beijing
+  price_range: 30-80
+  rating: 4.3
+  created_at: '2025-08-29T10:10:00.000000'
+
+- restaurant_id: restaurant_beijing_004
+  name: 大董烤鸭店
+  cuisine: 北京菜
+  location: Beijing
+  price_range: 200-400
+  rating: 4.8
+  created_at: '2025-08-29T10:15:00.000000'
+
+- restaurant_id: restaurant_beijing_005
+  name: 海底捞
+  cuisine: 火锅
+  location: Beijing
+  price_range: 100-180
+  rating: 4.9
+  created_at: '2025-08-29T10:20:00.000000'
+
+- restaurant_id: restaurant_beijing_006
+  name: 便宜坊
+  cuisine: 北京菜
+  location: Beijing
+  price_range: 80-150
+  rating: 4.4
+  created_at: '2025-08-29T10:25:00.000000'
+
+- restaurant_id: restaurant_beijing_007
+  name: 聚宝源
+  cuisine: 火锅
+  location: Beijing
+  price_range: 90-160
+  rating: 4.5
+  created_at: '2025-08-29T10:30:00.000000'
+
+- restaurant_id: restaurant_beijing_008
+  name: 眉州东坡
+  cuisine: 川菜
+  location: Beijing
+  price_range: 70-130
+  rating: 4.3
+  created_at: '2025-08-29T10:35:00.000000'
+
+- restaurant_id: restaurant_beijing_009
+  name: 西贝莜面村
+  cuisine: 西北菜
+  location: Beijing
+  price_range: 60-110
+  rating: 4.2
+  created_at: '2025-08-29T10:40:00.000000'
+
+- restaurant_id: restaurant_beijing_010
+  name: 将太无二
+  cuisine: 日料
+  location: Beijing
+  price_range: 120-250
+  rating: 4.6
+  created_at: '2025-08-29T10:45:00.000000'
+
+- restaurant_id: restaurant_beijing_011
+  name: 南京大牌档
+  cuisine: 淮扬菜
+  location: Beijing
+  price_range: 50-100
+  rating: 4.4
+  created_at: '2025-08-29T10:50:00.000000'
+
+- restaurant_id: restaurant_beijing_012
+  name: 绿茶餐厅
+  cuisine: 杭帮菜
+  location: Beijing
+  price_range: 60-120
+  rating: 4.3
+  created_at: '2025-08-29T10:55:00.000000'
+
+- restaurant_id: restaurant_beijing_013
+  name: 金鼎轩
+  cuisine: 粤菜
+  location: Beijing
+  price_range: 80-150
+  rating: 4.2
+  created_at: '2025-08-29T11:00:00.000000'
+
+- restaurant_id: restaurant_beijing_014
+  name: 巴奴毛肚火锅
+  cuisine: 火锅
+  location: Beijing
+  price_range: 100-180
+  rating: 4.7
+  created_at: '2025-08-29T11:05:00.000000'
+
+- restaurant_id: restaurant_beijing_015
+  name: 小吊梨汤
+  cuisine: 北京菜
+  location: Beijing
+  price_range: 70-130
+  rating: 4.5
+  created_at: '2025-08-29T11:10:00.000000'
+
+- restaurant_id: restaurant_beijing_016
+  name: 四季民福
+  cuisine: 北京菜
+  location: Beijing
+  price_range: 100-200
+  rating: 4.8
+  created_at: '2025-08-29T11:15:00.000000'
+
+- restaurant_id: restaurant_beijing_017
+  name: 胡大饭馆
+  cuisine: 川菜
+  location: Beijing
+  price_range: 90-160
+  rating: 4.6
+  created_at: '2025-08-29T11:20:00.000000'
+
+- restaurant_id: restaurant_beijing_018
+  name: 局气
+  cuisine: 北京菜
+  location: Beijing
+  price_range: 80-150
+  rating: 4.4
+  created_at: '2025-08-29T11:25:00.000000'
+
+- restaurant_id: restaurant_beijing_019
+  name: 南门涮肉
+  cuisine: 火锅
+  location: Beijing
+  price_range: 90-170
+  rating: 4.7
+  created_at: '2025-08-29T11:30:00.000000'
+
+- restaurant_id: restaurant_beijing_020
+  name: 羲和雅苑
+  cuisine: 北京菜
+  location: Beijing
+  price_range: 150-280
+  rating: 4.5
+  created_at: '2025-08-29T11:35:00.000000'
+
+# 上海市餐厅 (20个)
+- restaurant_id: restaurant_shanghai_001
+  name: 南翔馒头店
+  cuisine: 上海菜
+  location: Shanghai
+  price_range: 40-90
+  rating: 4.5
+  created_at: '2025-08-29T12:00:00.000000'
+
+- restaurant_id: restaurant_shanghai_002
+  name: 绿波廊
+  cuisine: 上海菜
+  location: Shanghai
+  price_range: 120-250
+  rating: 4.6
+  created_at: '2025-08-29T12:05:00.000000'
+
+- restaurant_id: restaurant_shanghai_003
+  name: 老正兴菜馆
+  cuisine: 上海菜
+  location: Shanghai
+  price_range: 80-160
+  rating: 4.4
+  created_at: '2025-08-29T12:10:00.000000'
+
+- restaurant_id: restaurant_shanghai_004
+  name: 小杨生煎
+  cuisine: 小吃
+  location: Shanghai
+  price_range: 20-50
+  rating: 4.3
+  created_at: '2025-08-29T12:15:00.000000'
+
+- restaurant_id: restaurant_shanghai_005
+  name: 外婆家
+  cuisine: 杭帮菜
+  location: Shanghai
+  price_range: 60-120
+  rating: 4.5
+  created_at: '2025-08-29T12:20:00.000000'
+
+- restaurant_id: restaurant_shanghai_006
+  name: 新荣记
+  cuisine: 台州菜
+  location: Shanghai
+  price_range: 300-600
+  rating: 4.9
+  created_at: '2025-08-29T12:25:00.000000'
+
+- restaurant_id: restaurant_shanghai_007
+  name: 鼎泰丰
+  cuisine: 台湾菜
+  location: Shanghai
+  price_range: 100-200
+  rating: 4.4
+  created_at: '2025-08-29T12:30:00.000000'
+
+- restaurant_id: restaurant_shanghai_008
+  name: 杏花楼
+  cuisine: 粤菜
+  location: Shanghai
+  price_range: 80-150
+  rating: 4.3
+  created_at: '2025-08-29T12:35:00.000000'
+
+- restaurant_id: restaurant_shanghai_009
+  name: 王宝和酒家
+  cuisine: 上海菜
+  location: Shanghai
+  price_range: 150-300
+  rating: 4.5
+  created_at: '2025-08-29T12:40:00.000000'
+
+- restaurant_id: restaurant_shanghai_010
+  name: 光明邨大酒家
+  cuisine: 上海菜
+  location: Shanghai
+  price_range: 60-120
+  rating: 4.4
+  created_at: '2025-08-29T12:45:00.000000'
+
+- restaurant_id: restaurant_shanghai_011
+  name: 苏浙汇
+  cuisine: 本帮菜
+  location: Shanghai
+  price_range: 120-250
+  rating: 4.6
+  created_at: '2025-08-29T12:50:00.000000'
+
+- restaurant_id: restaurant_shanghai_012
+  name: 蟹王府
+  cuisine: 上海菜
+  location: Shanghai
+  price_range: 200-400
+  rating: 4.7
+  created_at: '2025-08-29T12:55:00.000000'
+
+- restaurant_id: restaurant_shanghai_013
+  name: 老吉士酒家
+  cuisine: 本帮菜
+  location: Shanghai
+  price_range: 100-200
+  rating: 4.8
+  created_at: '2025-08-29T13:00:00.000000'
+
+- restaurant_id: restaurant_shanghai_014
+  name: 上海老饭店
+  cuisine: 上海菜
+  location: Shanghai
+  price_range: 90-180
+  rating: 4.5
+  created_at: '2025-08-29T13:05:00.000000'
+
+- restaurant_id: restaurant_shanghai_015
+  name: 梅龙镇酒家
+  cuisine: 川菜
+  location: Shanghai
+  price_range: 80-160
+  rating: 4.4
+  created_at: '2025-08-29T13:10:00.000000'
+
+- restaurant_id: restaurant_shanghai_016
+  name: 沈大成
+  cuisine: 小吃
+  location: Shanghai
+  price_range: 30-70
+  rating: 4.2
+  created_at: '2025-08-29T13:15:00.000000'
+
+- restaurant_id: restaurant_shanghai_017
+  name: 王家沙点心店
+  cuisine: 小吃
+  location: Shanghai
+  price_range: 40-80
+  rating: 4.3
+  created_at: '2025-08-29T13:20:00.000000'
+
+- restaurant_id: restaurant_shanghai_018
+  name: 绿雅酒家
+  cuisine: 本帮菜
+  location: Shanghai
+  price_range: 70-140
+  rating: 4.4
+  created_at: '2025-08-29T13:25:00.000000'
+
+- restaurant_id: restaurant_shanghai_019
+  name: 孔乙己酒家
+  cuisine: 绍兴菜
+  location: Shanghai
+  price_range: 90-180
+  rating: 4.3
+  created_at: '2025-08-29T13:30:00.000000'
+
+- restaurant_id: restaurant_shanghai_020
+  name: 上海滩餐厅
+  cuisine: 本帮菜
+  location: Shanghai
+  price_range: 150-300
+  rating: 4.7
+  created_at: '2025-08-29T13:35:00.000000'
+
+# 广州市餐厅 (20个)
+- restaurant_id: restaurant_guangzhou_001
+  name: 广州酒家
+  cuisine: 粤菜
+  location: Guangzhou
+  price_range: 100-200
+  rating: 4.7
+  created_at: '2025-08-29T14:00:00.000000'
+
+- restaurant_id: restaurant_guangzhou_002
+  name: 陶陶居
+  cuisine: 粤菜
+  location: Guangzhou
+  price_range: 80-160
+  rating: 4.6
+  created_at: '2025-08-29T14:05:00.000000'
+
+- restaurant_id: restaurant_guangzhou_003
+  name: 点都德
+  cuisine: 点心
+  location: Guangzhou
+  price_range: 60-120
+  rating: 4.5
+  created_at: '2025-08-29T14:10:00.000000'
+
+- restaurant_id: restaurant_guangzhou_004
+  name: 炳胜品味
+  cuisine: 粤菜
+  location: Guangzhou
+  price_range: 120-250
+  rating: 4.8
+  created_at: '2025-08-29T14:15:00.000000'
+
+- restaurant_id: restaurant_guangzhou_005
+  name: 莲香楼
+  cuisine: 点心
+  location: Guangzhou
+  price_range: 50-100
+  rating: 4.4
+  created_at: '2025-08-29T14:20:00.000000'
+
+- restaurant_id: restaurant_guangzhou_006
+  name: 泮溪酒家
+  cuisine: 粤菜
+  location: Guangzhou
+  price_range: 90-180
+  rating: 4.5
+  created_at: '2025-08-29T14:25:00.000000'
+
+- restaurant_id: restaurant_guangzhou_007
+  name: 惠食佳
+  cuisine: 粤菜
+  location: Guangzhou
+  price_range: 100-220
+  rating: 4.7
+  created_at: '2025-08-29T14:30:00.000000'
+
+- restaurant_id: restaurant_guangzhou_008
+  name: 大同酒家
+  cuisine: 粤菜
+  location: Guangzhou
+  price_range: 70-140
+  rating: 4.3
+  created_at: '2025-08-29T14:35:00.000000'
+
+- restaurant_id: restaurant_guangzhou_009
+  name: 北园酒家
+  cuisine: 粤菜
+  location: Guangzhou
+  price_range: 80-160
+  rating: 4.4
+  created_at: '2025-08-29T14:40:00.000000'
+
+- restaurant_id: restaurant_guangzhou_010
+  name: 幸运楼
+  cuisine: 粤菜
+  location: Guangzhou
+  price_range: 60-130
+  rating: 4.2
+  created_at: '2025-08-29T14:45:00.000000'
