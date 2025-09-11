@@ -47,6 +47,7 @@ class UserBase(BaseModel):
     username: str
     email: EmailStr
     preferences: List[str] = []
+    score: float = 0.0
     location: Optional[str] = None
 
 

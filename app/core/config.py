@@ -22,7 +22,7 @@ class Settings(BaseSettings):
     API_V1_STR: str = "/api/v1"
 
     # 服务器配置
-    HOST: str = "127.0.0.35"
+    HOST: str = "localhost"
     PORT: int = 8000
     RELOAD: bool = True
 

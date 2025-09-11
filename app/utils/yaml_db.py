@@ -64,7 +64,7 @@ class YAMLDatabase:
         """根据ID查找文档"""
         documents = self.load_collection(collection)
         for doc in documents:
-            if doc.get('id') == doc_id or doc.get('user_id') == doc_id:
+            if doc.get('id') == doc_id or doc.get('user_id') == doc_id or doc.get('restaurant_id') == doc_id:
                 return doc
         return None
 
