@@ -76,7 +76,8 @@ class UserService:
                 email=user_data["email"],
                 preferences=user_data["preferences"],
                 location=user_data.get("location"),
-                created_at=datetime.fromisoformat(user_data["created_at"])
+                created_at=datetime.fromisoformat(user_data["created_at"]),
+                score=len(user_data["my_list"])
             ))
 
         return users
@@ -107,3 +108,19 @@ class UserService:
         success = yaml_db.delete(self.collection_name, user_id)
         if not success:
             raise ValueError("用户不存在")
+
+    def get_my_list(self, user_id: str) -> List[str]:
+        """获取用户收藏列表的餐厅 id """
+        user_data = yaml_db.find_by_id(self.collection_name, user_id)
+        if not user_data:
+            raise ValueError("用户不存在")
+        return user_data.get("my_list", [])
+
+    def update_my_list(self, user_id: str, new_my_list: List[str]) -> List[str]:
+        """更新用户收藏列表的餐厅 id"""
+        user_data = yaml_db.find_by_id(self.collection_name, user_id)
+        if not user_data:
+            raise ValueError("用户不存在")
+        update_dict = {"my_list": new_my_list}
+        updated_data = yaml_db.update(self.collection_name, user_id, update_dict)
+        return updated_data.get("my_list", [])

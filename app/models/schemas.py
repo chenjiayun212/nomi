@@ -30,6 +30,7 @@ class RestaurantBase(BaseModel):
 class SuggestionRequest(BaseModel):
     user_ids: List[str]
     location: str
+    current_idea: str
 
 class RestaurantSuggestionItem(RestaurantBase):
     match_score: float

@@ -45,15 +45,18 @@ class SuggestionService:
             raise ValueError("Single user suggestions require exactly one user ID.")
         logger.debug(f"TODO: Generating suggestions for single user: {request.user_ids[0]} at location: {request.location}")
 
-        # 参考：用户过去的历史评价 + 位置 + 其他上下文信息
-        history_comments = self.comment_service.get_user_comments(request.user_ids[0])
-        logging.info(f"User {request.user_ids[0]} history comments: {history_comments}")
         local_restaurants = self.restaurant_service.search_restaurants(location=request.location)
         logging.info(f"Local restaurants in {request.location}: {local_restaurants}")
 
+        user_my_list = self.user_service.get_my_list(request.user_ids[0])
+
+        restaurant_info = [self.restaurant_service.get_restaurant(uid) for uid in user_my_list]
+
         data = self.llm(f"为用户 {request.user_ids[0]} 在位置 {request.location} 推荐餐厅\n\n"
                         f"---\n\n"
-                        f"用户的历史评价是：{history_comments}\n\n"
+                        f"用户现在的想法是：{request.current_idea}\n\n"
+                        f"---\n\n"
+                        f"用户历史上喜欢的餐厅排序（从喜欢到不喜欢）依次是：{restaurant_info}"
                         f"---\n\n"
                         f"在{request.location}的餐馆信息包括：{local_restaurants}")
 

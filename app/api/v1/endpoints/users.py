@@ -8,9 +8,11 @@
 #
 from fastapi import APIRouter, Depends, HTTPException, status
 from typing import List
-from app.models.schemas import UserCreate, UserResponse, UserUpdate
+from app.models.schemas import UserCreate, UserResponse, UserUpdate, \
+    RestaurantResponse
 from app.services.user_service import UserService
-from app.api.dependencies import get_user_service
+from app.services.restaurant_service import RestaurantService
+from app.api.dependencies import get_user_service, get_restaurant_service
 
 router = APIRouter()
 
@@ -68,3 +70,33 @@ async def delete_user(
         return {"message": "用户删除成功"}
     except ValueError as e:
         raise HTTPException(status_code=404, detail=str(e))
+
+@router.get("/myList/{user_id}", response_model=List[RestaurantResponse])
+async def get_user_my_list(
+    user_id: str,
+    user_service: UserService = Depends(get_user_service),
+    restaurant_service: RestaurantService = Depends(get_restaurant_service),
+):
+    """获取用户的收藏列表"""
+    user = user_service.get_user(user_id)
+    if not user:
+        raise HTTPException(status_code=404, detail="不存在")
+    my_list = user_service.get_my_list(user_id)
+    return [restaurant_service.get_restaurant(rid) for rid in my_list
+            if restaurant_service.get_restaurant(rid)]
+
+@router.put("/myList/{user_id}/", response_model=List[str])
+async def update_user_my_list(
+    user_id: str,
+    new_my_list: List[str],
+    user_service: UserService = Depends(get_user_service)
+):
+    """更新用户的收藏列表，添加或移除餐厅"""
+    user = user_service.get_user(user_id)
+    if not user:
+        raise HTTPException(status_code=404, detail="用户不存在")
+    try:
+        updated_list = user_service.update_my_list(user_id, new_my_list)
+        return updated_list
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))

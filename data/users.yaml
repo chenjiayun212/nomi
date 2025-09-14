@@ -6,7 +6,11 @@
   location: Nanjing
   created_at: '2025-08-29T16:45:17.256227'
   password: China123
-
+  my_list:
+  - restaurant_shanghai_001
+  - restaurant_shanghai_002
+  - restaurant_shanghai_003
+  - restaurant_shanghai_004
 - user_id: user_a2f4b689
   username: Wei Zhang
   email: wei.zhang@email.com
@@ -16,7 +20,12 @@
   location: Shanghai
   created_at: '2025-08-29T17:30:45.123456'
   password: Shanghai2024
-
+  my_list:
+  - restaurant_shanghai_009
+  - restaurant_shanghai_013
+  - restaurant_shanghai_001
+  - restaurant_shanghai_002
+  - restaurant_shanghai_003
 - user_id: user_c3d5e791
   username: Ming Li
   email: ming.li@email.com
@@ -26,7 +35,10 @@
   location: Beijing
   created_at: '2025-08-29T18:15:22.789012'
   password: Beijing789
-
+  my_list:
+  - restaurant_shanghai_009
+  - restaurant_shanghai_013
+  - restaurant_shanghai_001
 - user_id: user_d4e6f892
   username: Xia Wang
   email: xia.wang@email.com
@@ -36,3 +48,4 @@
   location: Guangzhou
   created_at: '2025-08-29T19:20:33.456789'
   password: Guangzhou456
+  my_list: []
